@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1f4">
+<title>Teresa, eu te amo ♡</title>
+<style>
+:root{--rose:#bd667e;--rose-dark:#8f4058;--pink:#f8dce4;--cream:#fff9f7;--ink:#563b43;--muted:#9b7d84;--line:#f0dce1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button,input{font:inherit}.top{position:absolute;top:0;left:0;width:100%;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;color:#fff;z-index:2}.brand{font-size:1.25rem;letter-spacing:.04em}.nav{font:600 .78rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.nav a{color:inherit;text-decoration:none;margin-left:24px}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:120px 22px 80px;position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(70,28,43,.65),rgba(139,61,83,.32)),url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#ffffff24;font-size:clamp(9rem,25vw,23rem);line-height:1}.hero:before{left:-3%;top:10%}.hero:after{right:-3%;bottom:-8%}
+.hero-inner{position:relative;z-index:1;max-width:850px;color:white}.eyebrow{font:600 .72rem Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#ffe3eb}.hero h1{font-size:clamp(3.5rem,10vw,7.7rem);font-weight:400;line-height:.95;margin:18px 0}.hero h1 em{font-weight:400;color:#ffd8e2}.hero p{font-size:clamp(1.1rem,2.5vw,1.45rem);line-height:1.7;max-width:620px;margin:24px auto 0}.pill{display:inline-block;margin-top:32px;border:1px solid #ffffffa8;border-radius:40px;padding:13px 25px;color:white;text-decoration:none;font:600 .75rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:.2s}.pill:hover{background:white;color:var(--rose-dark)}
+section{padding:92px 7%}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}.kicker{font:600 .7rem Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--rose)}h2{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:400;margin:12px 0;color:var(--rose-dark)}.section-head p{font-size:1.08rem;line-height:1.7;color:var(--muted)}
+.timer-section{background:#fff0f3}.timer-card{max-width:920px;margin:auto;padding:45px 28px;background:#fff;border:1px solid var(--line);border-radius:28px;box-shadow:0 18px 55px #a85e7312;text-align:center}.timer-date{font:600 .78rem Arial,sans-serif;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:32px auto 18px;max-width:720px}.time-unit{padding:20px 8px;background:var(--cream);border-radius:18px;border:1px solid var(--line)}.time-unit strong{display:block;font:400 clamp(2.3rem,7vw,4.5rem) Georgia;color:var(--rose)}.time-unit span{font:600 .7rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}.timer-note{font-size:1.05rem;color:var(--muted);margin:15px 0 0}
+.message{max-width:790px;margin:auto;text-align:center}.message .letter{background:#fff;padding:clamp(28px,6vw,60px);border-radius:4px 30px 4px 30px;border:1px solid var(--line);box-shadow:0 18px 50px #a85e7310;position:relative}.letter:before{content:"♡";font-size:2rem;color:var(--rose)}.letter p{font-size:clamp(1.12rem,2.4vw,1.35rem);line-height:1.95;margin:20px 0}.signature{font-style:italic;font-size:1.5rem;color:var(--rose-dark)}
+.gallery-section{background:#fff0f3}.upload-panel{max-width:900px;margin:0 auto 28px;padding:22px;background:#fff;border:1px dashed #d9a8b5;border-radius:20px;text-align:center}.upload-panel p{color:var(--muted);line-height:1.6}.upload-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.file-btn,.action-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:30px;border:0;background:var(--rose);color:#fff;cursor:pointer;font:600 .82rem Arial,sans-serif;letter-spacing:.03em}.file-btn.secondary{background:#f8e6eb;color:var(--rose-dark)}input[type=file]{display:none}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1050px;margin:auto}.photo{aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#f7dce4,#fff);display:grid;place-items:center;position:relative}.photo img{width:100%;height:100%;object-fit:cover}.photo .placeholder{padding:20px;text-align:center;color:#b47c8b;line-height:1.7}.photo button{position:absolute;top:10px;right:10px;border:0;border-radius:50%;width:32px;height:32px;background:#ffffffdf;color:#8f4058;cursor:pointer}.music-card{max-width:760px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;text-align:center}.music-icon{font-size:3rem}.track-name{font-size:1.3rem;margin:12px 0;color:var(--rose-dark)}audio{width:min(100%,500px);margin:15px auto}.music-help{font: .85rem Arial,sans-serif;color:var(--muted);line-height:1.6}.footer{text-align:center;padding:38px 20px;background:#633c49;color:#ffeaf0}.footer .heart{font-size:1.6rem}.footer p{font: .75rem Arial,sans-serif;letter-spacing:.1em}
+@media(max-width:700px){.top{padding:18px 5%}.nav a{margin-left:10px;font-size:.65rem}.hero{min-height:82vh}.timer{grid-template-columns:repeat(2,1fr)}section{padding:70px 5%}.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.photo:last-child:nth-child(odd){grid-column:span 2;aspect-ratio:16/9}.timer-card{padding:30px 16px}}
+@media(max-width:390px){.nav a{margin-left:6px;letter-spacing:.04em}.brand{font-size:1rem}.gallery{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">para Teresa ♡</div><nav class="nav"><a href="#tempo">Nosso tempo</a><a href="#carta">Minha carta</a><a href="#memorias">Memórias</a></nav></header>
+<main>
+<section class="hero">
+ <div class="hero-inner"><div class="eyebrow">um amor, uma história, infinitos momentos</div><h1>Eu amo <em>você, Teresa.</em></h1><p>Você é minha melhor escolha, minha tchutchukinha. E, entre tantas coisas bonitas que a vida poderia me dar, eu escolheria você de novo.</p><a class="pill" href="#tempo">Veja nossa história ↓</a></div>
+</section>
+<section class="timer-section" id="tempo">
+ <div class="section-head"><div class="kicker">desde o nosso sim</div><h2>O tempo ao seu lado</h2><p>Nosso namoro começou em 11 de maio de 2026. Cada segundo desde então é parte da nossa história.</p></div>
+ <div class="timer-card"><div class="timer-date">Desde 11 de maio de 2026</div><div class="timer" aria-live="off">
+  <div class="time-unit"><strong id="days">—</strong><span>Dias</span></div><div class="time-unit"><strong id="hours">—</strong><span>Horas</span></div><div class="time-unit"><strong id="minutes">—</strong><span>Minutos</span></div><div class="time-unit"><strong id="seconds">—</strong><span>Segundos</span></div>
+ </div><p class="timer-note" id="timer-note">Contando cada instante ao seu lado. ♡</p></div>
+</section>
+<section id="carta">
+ <div class="section-head"><div class="kicker">de mim para você</div><h2>Uma carta para o meu amor</h2></div>
+ <div class="message"><div class="letter"><p>Teresa, eu te amo muito. Você é minha melhor escolha, minha tchutchukinha, meu carinho preferido e uma das partes mais bonitas da minha vida.</p><p>Quero continuar construindo nossa história, colecionando momentos, risadas, abraços e lembranças. Obrigado por ser você e por dividir a vida comigo.</p><p>Se eu pudesse escolher mais uma vez, escolheria você. Hoje e em todos os amanhãs.</p><div class="signature">Com todo o meu amor. ♡</div></div></div>
+</section>
+<section class="gallery-section" id="memorias">
+ <div class="section-head"><div class="kicker">nossos momentos</div><h2>Memórias que guardo</h2><p>Adicione suas fotos favoritas e monte aqui a nossa pequena coleção de lembranças.</p></div>
+ <div class="upload-panel"><p>Escolha fotos do seu computador ou celular para visualizar nesta galeria.</p><div class="upload-actions"><label class="file-btn" for="photo-input">＋ Adicionar fotos</label><input id="photo-input" type="file" accept="image/*" multiple><button class="action-btn secondary" id="clear-photos" type="button">Limpar galeria</button></div><p class="music-help">As fotos escolhidas aparecem neste navegador. Para que todos vejam as mesmas fotos no site publicado, envie os arquivos ao repositório do GitHub.</p></div>
+ <div class="gallery" id="gallery"><div class="photo"><div class="placeholder">♡<br>Uma lembrança especial<br>começa aqui</div></div><div class="photo"><div class="placeholder">♡<br>Um sorriso para guardar</div></div><div class="photo"><div class="placeholder">♡<br>Nossa próxima memória</div></div></div>
+</section>
+<section id="musica">
+ <div class="section-head"><div class="kicker">trilha sonora do nosso amor</div><h2>Nossa música</h2><p>Escolha uma música especial para tocar enquanto você visita este cantinho.</p></div>
+ <div class="music-card"><div class="music-icon">♫</div><div class="track-name" id="track-name">Uma música para nós</div><label class="file-btn" for="music-input">＋ Escolher música</label><input id="music-input" type="file" accept="audio/*"><audio id="audio-player" controls preload="metadata"></audio><p class="music-help">Selecione um arquivo MP3, WAV ou outro áudio compatível. A reprodução começa quando você apertar play.</p><p class="music-help">A música escolhida também fica apenas neste navegador até você adicionar o arquivo ao GitHub.</p></div>
+</section>
+</main>
+<footer class="footer"><div class="heart">♡</div><p>FEITO COM AMOR PARA TERESA · 11.05.2026</p><div>Eu escolheria você outra vez.</div></footer>
+<script>
+(function(){
+ // A data foi informada sem horário; para a contagem, considera-se 00:00 no horário local de 11/05/2026.
+ const start = new Date(2026, 4, 11, 0, 0, 0);
+ const $ = id => document.getElementById(id);
+ function updateTimer(){
+   const now = new Date();
+   let diff = now - start;
+   if(diff < 0){ $('days').textContent='0';$('hours').textContent='0';$('minutes').textContent='0';$('seconds').textContent='0';$('timer-note').textContent='Nossa contagem começa em 11 de maio de 2026. ♡';return; }
+   const totalSeconds = Math.floor(diff/1000);
+   const days = Math.floor(totalSeconds/86400);
+   const hours = Math.floor((totalSeconds%86400)/3600);
+   const minutes = Math.floor((totalSeconds%3600)/60);
+   const seconds = totalSeconds%60;
+   $('days').textContent=days.toLocaleString('pt-BR');
+   $('hours').textContent=String(hours).padStart(2,'0');
+   $('minutes').textContent=String(minutes).padStart(2,'0');
+   $('seconds').textContent=String(seconds).padStart(2,'0');
+   $('timer-note').textContent='E a nossa história continua, segundo por segundo. ♡';
+ }
+ updateTimer();setInterval(updateTimer,1000);
+ const input=$('photo-input'), gallery=$('gallery');
+ input.addEventListener('change',()=>{
+   [...input.files].forEach(file=>{
+     if(!file.type.startsWith('image/')) return;
+     const url=URL.createObjectURL(file), card=document.createElement('div');card.className='photo';
+     const img=document.createElement('img');img.src=url;img.alt='Foto adicionada à galeria';
+     const remove=document.createElement('button');remove.type='button';remove.textContent='×';remove.setAttribute('aria-label','Remover foto');
+     remove.addEventListener('click',()=>{URL.revokeObjectURL(url);card.remove();});
+     card.append(img,remove);gallery.append(card);
+   });
+   input.value='';
+ });
+ $('clear-photos').addEventListener('click',()=>{gallery.innerHTML='<div class="photo"><div class="placeholder">♡<br>Uma lembrança especial<br>começa aqui</div></div><div class="photo"><div class="placeholder">♡<br>Um sorriso para guardar</div></div><div class="photo"><div class="placeholder">♡<br>Nossa próxima memória</div></div>';});
+ const musicInput=$('music-input'), player=$('audio-player');let currentAudioUrl=null;
+ musicInput.addEventListener('change',()=>{
+   const file=musicInput.files && musicInput.files[0];if(!file)return;
+   if(currentAudioUrl)URL.revokeObjectURL(currentAudioUrl);
+   currentAudioUrl=URL.createObjectURL(file);player.src=currentAudioUrl;$('track-name').textContent=file.name;player.load();
+ });
+})();
+</script>
+</body>
+</html>
